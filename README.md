@@ -59,15 +59,17 @@ Accurate Cyber Bear transforms how security operations leverage messaging platfo
 ## 🚀 Quick Start
 
 ### Docker (Recommended)
+# Pull and run
 
 ```bash
-# Pull and run
 docker pull ghcr.io/Iankulani/accurate-cyber-bear:latest
 docker run -d --name cyber-bear -p 8080:8080 --privileged ghcr.io/iank/accurate-cyber-bear:latest
 
 # Or use docker-compose
+```bash
 git clone https://github.com/Iankulani/accurate_cyber_bear.git
 cd accurate-cyber-bear
+```            
 docker-compose up -d
 
 
