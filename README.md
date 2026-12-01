@@ -141,7 +141,6 @@ Scanner	nikto, nikto_status
 IP Mgmt	add_ip, remove_ip, block_ip, unblock_ip, list_ips, ip_info
 Reports	threats, report, dashboard, chart
 
-Examples
 # Network scanning
 ```bash
 ping 8.8.8.8
